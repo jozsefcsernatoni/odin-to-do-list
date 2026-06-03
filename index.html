@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<script defer src="main.js"></script></head>
+<body>
+    <div class="header">
+        <div class="logo">TODOist : </div>
+        <div class="sectiontitle"></div>
+    </div>
+    <div class="page">
+        <div class="navigation">
+            <ul>
+                <li><a href="">todos</a></li>
+                <li><a href="">projects</a></li>
+                
+            </ul>
+            
+            <form action="" id="newForm">
+                <fieldset class="newfieldset">
+                    <legend></legend>
+                
+                    <label for="inpNewTitle">Title: </label>
+                    <input type="text" name="inpNewTitle" id="inpNewTitle">
+                    <label for="inpNewDueDate">Due date: </label>
+                    <input type="date" name="inpNewDueDate" id="inpNewDueDate">
+                    <label for="inpNewProject">Project: </label>
+                    <select name="inpNewProject" id="inpNewProject">
+
+                    </select>
+                    <label for="inpDescription">Description: </label>
+                    <textarea name="inpDescription" id="inpDescription"></textarea>
+                    <label for="inpNewPriority">Priority: </label>
+                        <select name="inpNewPriority" id="inpNewPriority">
+                            <option value="low">low</option>
+                            <option value="medium">medium</option>
+                            <option value="high">high</option>
+                        </select>
+                    <label for="inpNewNote">Note:</label>
+                        <input type="text" name="inpNewNote" id="inpNewNote">
+                    <button type="button">Reset</button>
+                    <button type="button">Submit</button>
+                    </fieldset>
+            </form>
+                
+        </div>
+        
+        <div class="content">
+        </div>
+    </div>
+</body>
+</html>
